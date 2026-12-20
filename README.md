@@ -1,0 +1,1 @@
+# Ruzgar-Turbini-Frenleme-Kontrolu
